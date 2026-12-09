@@ -1,4 +1,6 @@
-# Project_Template_ComputerScience2
+# Project Title: 
+Making Everyday Tasks Easier Through Technology
+
 
 # 📊 Data Insights Dashboard Project
 
