@@ -2,23 +2,7 @@
 Making Everyday Tasks Easier Through Technology
 
 
-# 📊 Data Insights Dashboard Project
+Project Idea
 
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
-
-## 📂 Repository Structure
-- `/data` → Contains sample JSON datasets you can choose from.
-- `/docs` → Place your project proposal and related documentation here.
-- `README.md` → Basic introduction to your project.
-
-## Instructions:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
-
-##  Getting Started
-- Fork or clone this repository.
-- Open the datasets in the `/data` folder to explore the contents.
-- Follow the proposal template to draft your plan.
+  Our project is "Making Everyday Tasks Easier Through Technology", an application to simplify the management and verification of student identification records. It helps students and school staff to easily add, search, view, update and delete student information such as names, ID numbers, grade levels and sections. The program uses arrays, multiple types of loops, functions, verification systems and data tables to organize and manage information efficiently. “By having a simple and intuitive user interface and processes, students can access and verify their information without spending too much time navigating through the application. To summarize, we are trying to create a simple and accessible system to make the process of handling the student identification records faster, more organized, and less time-consuming for students and school staff.
 
